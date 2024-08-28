@@ -3,11 +3,12 @@
 ## 📌 상세 기술 스택
 
 
-- OS : Ubuntu
-- Container : Docker v26.0.0
-- Orchestration : Kubernetes v1.27.12
+- OS : Ubuntu 22.04
+- Container : Docker v27.2.0
+- Orchestration : Kubernetes v1.29.12
+- k8s Dashboard : v2.7.0
 - CNI : Calico v3.27.0
-- CI/CD : Jenkins v2.440.1
+- CI/CD : Jenkins v2.473
 <!--
 - Monitoring : Prometheus, Grafana(dashboard_ID - 315)
 - Notification : Slack plugin
@@ -22,8 +23,8 @@
 -->
 
 - CentOS 8 기반의 리눅스 가상 머신 5대로 구성된 k8s 클러스터를 구축
-- Master Node :1대
-- Worker Node: 4대
+- Master Node :1대 ( 4 core , 12GB )
+- Worker Node: 4대 ( 2 core , 8GB )
 - k8s 클러스터 내부의 Pod 간 통신을 위한 네트워크 플러그인 위해 Calico CNI 설치
 - Service 생성시 LoadBalance Type 사용을 위해 Metallb를 설치
 - 같은 네트워크 대역폭을 사용하여 하나의 k8s 클러스터를 구성하기 위해 네트워크 장치로 브릿지를 사용
